@@ -3,7 +3,7 @@ import type { ProductsResponse, CategoriesResponse } from "../types";
 
 // Base API URL — points to the backend
 const api = axios.create({
-  baseURL: "http://localhost:5000/api",
+  baseURL: "https://techerudite-task-backend.onrender.com/api",
   headers: { "Content-Type": "application/json" },
 });
 
